@@ -10,7 +10,7 @@ We definitely endorse moving over to Formbricks at this stage. They are very muc
 
 ![OhMyForm](public/logo.png)
 
-# OhMyForm
+# OhMyForm -- 
 
 ![Project Status](https://badgen.net/github/checks/ohmyform/ohmyform)
 ![Latest Release](https://badgen.net/github/tag/ohmyform/ohmyform)
